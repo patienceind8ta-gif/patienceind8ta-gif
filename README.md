@@ -32,6 +32,20 @@ analysed in **Power BI** and accepted through **UAT**.
 
 <a href="https://github.com/patienceind8ta-gif/healthcare-analytics-portfolio"><img src="https://github.com/patienceind8ta-gif/healthcare-analytics-portfolio/raw/main/docs/images/1-overview.png" width="720" alt="Healthcare performance dashboard overview"></a>
 
+#### [Dental clinic analytics in Excel](https://github.com/patienceind8ta-gif/dental-clinic-excel-analytics)
+A year of messy appointment, billing and patient exports from a fictional two-branch dental clinic, cleaned with **Power Query** and
+turned into a one-page **PivotTable dashboard** with slicers, a front-desk **recall list** and a **patient lookup** (XLOOKUP, LET, FILTER).
+
+- No-shows rise from 9% (booked the same week) to 28% (booked over 4 weeks ahead); SMS reminders roughly halve them
+- One dentist carries 75% of a branch's bookings, and his patients wait twice as long for a slot
+- KES 1.57M of insurance claims unpaid, 60% of it with SHA
+
+<a href="https://github.com/patienceind8ta-gif/dental-clinic-excel-analytics"><img src="https://github.com/patienceind8ta-gif/dental-clinic-excel-analytics/raw/main/docs/images/dashboard.png" width="720" alt="Dental clinic Excel dashboard"></a>
+
+#### [Predicting missed dental appointments](https://github.com/patienceind8ta-gif/dental-no-show-prediction)
+A **Python** notebook (pandas, scikit-learn) that ranks bookings by no-show risk so the front desk knows whom to call first.
+Logistic regression, tested on the last three months of the year: calling the riskiest 20% of bookings reaches 39% of no-shows.
+
 ---
 
 ### Skills and where to see them
@@ -45,6 +59,8 @@ analysed in **Power BI** and accepted through **UAT**.
 | Data quality and root cause | [28 rules, root cause, corrective actions](https://github.com/patienceind8ta-gif/kenya-opd-health-information-system/tree/main/05-assess) |
 | Confidentiality | [De-identification, access roles, disclosure procedure](https://github.com/patienceind8ta-gif/kenya-opd-health-information-system/blob/main/05-assess/confidentiality_and_disclosure.md) |
 | SQL data cleaning | [14-script PostgreSQL pipeline](https://github.com/patienceind8ta-gif/healthcare-analytics-portfolio/tree/main/sql) |
+| Excel | [Power Query, PivotTables, slicers, XLOOKUP, dynamic arrays](https://github.com/patienceind8ta-gif/dental-clinic-excel-analytics) |
+| Python | [pandas, scikit-learn, Jupyter](https://github.com/patienceind8ta-gif/dental-no-show-prediction) |
 | Dashboards | [Power BI: healthcare](https://github.com/patienceind8ta-gif/healthcare-analytics-portfolio) · [Power BI: OPD](https://github.com/patienceind8ta-gif/kenya-opd-health-information-system/tree/main/06-analyse) |
 | UAT and documentation | [Test cases, defect log, user guide, data dictionary](https://github.com/patienceind8ta-gif/kenya-opd-health-information-system/tree/main/07-support) |
 
